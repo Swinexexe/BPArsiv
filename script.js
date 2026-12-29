@@ -166,12 +166,12 @@ const duyurular = [
     {
         baslik: "Final Sınav Takvimi Yayınlandı",
         tarih: "26 Aralık 2026 10:29",
-        icerik: "Final sınav programı Drive arşivine eklendi. Sınavları 4 Ocak Pazartesi günü başlıyor. Tam PDF dosyasına Genel Bakış sekmesinden ulaşabilirsiniz."
+        icerik: "Final sınav programları Sınav Takvimi sekmesine eklendi. Sınavlar 4 Ocak Pazartesi günü başlayacaktır."
     },
     {
         baslik: "Drive Arşivi Toplam Boyut ve Düzenleme",
         tarih: "26 Aralık 2026",
-        icerik: "Tüm ders klasörleri güncellenmiş olup toplam 182 dosya (8,31 GB) erişime açıktır."
+        icerik: "Tüm ders klasörleri güncellenmiş olup toplam 181 dosya (8,31 GB) erişime açıktır."
     }
 ];
 
