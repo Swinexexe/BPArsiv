@@ -138,7 +138,7 @@ const sinavTakvimi = [
     {
         ders: "Görsel Tasarım",
         tarih: "13 Ocak 2027 Çarşamba 13:30",
-        derslik: "Bayrampaşa - Lab",
+        derslik: "Bayrampaşa - Lab 1",
         driveUrl: "https://drive.google.com/drive/folders/1zuQDN9kY4j32NM77VSyK0CEEs9oIP--P",
         konular: [ ]
     }
