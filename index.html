@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BP-1 // SİBER ARŞİV & SINAV PORTALI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hareketli DNA/Sarmal ve Noktalı Daire Arka Planı -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="radar-overlay">
+        <div class="dotted-circle c1"></div>
+        <div class="dotted-circle c2"></div>
+        <div class="dotted-circle c3"></div>
+    </div>
+
+    <!-- Üst Menü (HUD Header) -->
+    <header class="hud-header">
+        <div class="brand">
+            <span class="hex-icon">⬢</span>
+            <div class="brand-text">
+                <h1>BILGISAYAR PROGRAMCILIGI // BP-1</h1>
+                <span class="subtitle">ISTANBUL YENI YUZYIL UNIVERSITESI — ARSIV SISTEMI</span>
+            </div>
+        </div>
+        <nav class="hud-nav">
+            <button class="nav-btn active" data-target="genel-bakis">GENEL BAKIS</button>
+            <button class="nav-btn" data-target="ders-notlari">DERS ARSIVI</button>
+            <button class="nav-btn" data-target="sinav-takvimi">SINAV TAKVIMI</button>
+            <button class="nav-btn" data-target="projeler">PROJELER</button>
+            <button class="nav-btn" data-target="duyurular">DUYURULAR</button>
+        </nav>
+        <div class="status-panel">
+            <span class="status-dot"></span>
+            <span id="live-clock">00:00:00</span>
+            <span class="status-tag">AG: SIFRELI</span>
+        </div>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="hud-container">
+        
+        <!-- 1. BÖLÜM: GENEL BAKIŞ (Merkezi Terminal) -->
+        <section id="genel-bakis" class="tab-section active">
+            <div class="hero-grid">
+                <!-- Sol Terminal Logları -->
+                <div class="hud-panel terminal-panel">
+                    <div class="panel-header">
+                        <span>>_ SISTEM_GUNLUGU</span>
+                        <span class="badge">CANLI</span>
+                    </div>
+                    <div class="terminal-body" id="terminal-logs">
+                        <p>[OK] Google Drive ana arşivi bağlandı.</p>
+                        <p>[OK] 8 ders klasörü senkronize edildi.</p>
+                        <p>[OK] 2026-2027 Güz Final programı yüklendi.</p>
+                        <p>[UYARI] Final sınavları 4 Ocak'ta başlıyor.</p>
+                        <p>[UYARI] 31 Aralık son tarihli Web Projesi yaklaşıyor.</p>
+                        <p class="blink-cursor">>_ Kodlanıyor_</p>
+                    </div>
+                </div>
+
+                <!-- Merkez Başlık & Hızlı Erişim -->
+                <div class="center-core">
+                    <div class="core-badge">ERİSİM ONAYLANDI // SİSTEM BASLATILDI</div>
+                    <h2 class="glitch-title">BP ARSIV</h2>
+                    <p class="core-desc">
+                        Tüm ders notları, UZEM materyalleri, sınıf duyuruları ve interaktif final sınav takvimi tek bir merkezde toplandı.
+                    </p>
+                    <div class="core-actions">
+                        <a href="https://drive.google.com/drive/folders/1scYMtTZwSQwpsu1fWregVkqQDnm9Zq0a" target="_blank" class="cyber-btn primary">
+                            <span>DRIVE ANA KLASORUNU AC ↗</span>
+                        </a>
+                        <button class="cyber-btn secondary" onclick="switchTab('sinav-takvimi')">
+                            <span>SINAV TAKVIMINE GIT</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sağ İstatistik Paneli -->
+                <div class="hud-panel stats-panel">
+                    <div class="panel-header">
+                        <span>// VERI_OZETI</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">TOPLAM DERS</span>
+                        <span class="stat-value">8</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">TOPLAM DOSYA</span>
+                        <span class="stat-value">181</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">ARSIV BOYUTU</span>
+                        <span class="stat-value highlight">8.31 GB</span>
+                    </div>
+                    <div class="extra-links">
+                        <a href="https://drive.google.com/file/d/1VzP9-_YGNSY56Fkqo2vg7wsN4SSezdRd/view?usp=drivesdk" target="_blank" class="mini-link">📄 Final Programı (PDF)</a>
+                        <a href="https://sinavsorgu.yeniyuzyil.edu.tr/sorgu.aspx" target="_blank" class="mini-link">📍 UZEM Sınav Yerini Öğren</a>
+                        <a href="https://drive.google.com/file/d/1sJRWZiZmCX59Wubu_ogvMIaBS9GGC0ev/view?usp=drive_link" target="_blank" class="mini-link">📊 Quiz Sonuçları (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. BÖLÜM: DRIVE DERS ARŞİVİ -->
+        <section id="ders-notlari" class="tab-section">
+            <div class="section-header">
+                <h2>// DRIVE_DERS_NOTU_ARSIVI</h2>
+                <p>İlgili klasöre tıklayarak doğrudan Google Drive üzerindeki ders notlarına ve kaynaklara ulaşabilirsiniz.</p>
+            </div>
+            <div class="cards-grid" id="drive-folders-grid">
+                <!-- JS ile doldurulacak -->
+            </div>
+        </section>
+
+        <!-- 3. BÖLÜM: SINAV TAKVİMİ (Tıklanabilir Modallı) -->
+        <section id="sinav-takvimi" class="tab-section">
+            <div class="section-header">
+                <h2>// FİNAL_SINAV_TAKVİMİ</h2>
+                <p>Bir sınava tıklayarak <strong>sınav konularını</strong> görüntüleyebilir ve ilgili <strong>Drive klasörüne</strong> tek tıkla gidebilirsiniz.</p>
+            </div>
+            <div class="exam-grid" id="exam-list-grid">
+                <!-- JS ile doldurulacak -->
+            </div>
+        </section>
+
+        <!-- 4. BÖLÜM: PROJELER -->
+        <section id="projeler" class="tab-section">
+            <div class="section-header">
+                <h2>// PROJELER</h2>
+                <p>Yapılması gereken projeler ve bilgilendirmeleri.</p>
+            </div>
+            <div class="projects-list" id="projects-container">
+                <!-- JS ile doldurulacak -->
+            </div>
+        </section>
+
+        <!-- 5. BÖLÜM: SINIF DUYURULARI -->
+        <section id="duyurular" class="tab-section">
+            <div class="section-header">
+                <h2>// SINIF_DUYURULARI</h2>
+                <p>Bilgisayar Programcılığı güncel duyuru ve bilgilendirmeleri.</p>
+            </div>
+            <div class="announcements-list" id="announcements-container">
+                <!-- JS ile doldurulacak -->
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Sınav Konuları Modal Penceresi -->
+    <div id="exam-modal" class="modal-backdrop">
+        <div class="modal-box hud-panel">
+            <div class="panel-header">
+                <span id="modal-exam-title">SINAV DETAYI</span>
+                <button class="close-btn" id="close-modal">✕ KAPAT</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <span id="modal-exam-date" class="meta-tag">TARİH</span>
+                    <span id="modal-exam-room" class="meta-tag">DERSLİK</span>
+                </div>
+                <h3>SINAV KONULARI & KAYNAKLAR</h3>
+                <ul class="topic-list" id="modal-topics-list">
+                    <!-- JS ile doldurulacak -->
+                </ul>
+                <div class="modal-footer">
+                    <a id="modal-drive-btn" href="#" target="_blank" class="cyber-btn primary">
+                        <span>TÜM DERS NOTLARINI DRIVE'DA AÇ ↗</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
