@@ -161,7 +161,7 @@ const duyurular = [
     {
         baslik: "Kodlama Dersleri Quiz Sonuçları Dosyasının Tasarımı Güncellendi",
         tarih: "29 Aralık 2026 21:05",
-        icerik: "Ad-Soyad ve ders ortalaması eklendi"
+        icerik: "Ders ortalaması eklendi"
     },
     {
         baslik: "Final Sınav Takvimi Yayınlandı",
