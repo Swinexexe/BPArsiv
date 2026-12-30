@@ -146,12 +146,12 @@ const sinavTakvimi = [
 
 const projeler = [
     {
-        baslik: "Web Tasarım Dersi Proje Ödevi",
+        baslik: "Web Tasarımının Temelleri Dersi Proje Ödevi",
         tarih: "24 Aralık 2026 14:20 - 31 Aralık 2026 23:59",
         icerik: "• Proje Konusu: Öğrencinin tercihine bırakılmıştır<br>• Proje Sunumu: Sınıftaki tüm öğrenciler sunum yapacaktır<br> • Proje Teslimi: Projeler UZEM üzerinden teslim edilecektir<br> • Son Teslim Tarihi: 31 Aralık 2026, saat 23.59<br><br>Proje kapsamında hazırlanması gereken içerikler, teknik gereklilikler ve diğer hususlar ders yönergesinde belirtilmiştir (drivedan ulaşabilirsiniz). Projelerinizi hazırlarken yönergeyi dikkatlice incelemeniz ve belirtilen tüm gereklilikleri eksiksiz yerine getirmeniz gerekmektedir. Sunum sırasında hazırladığınız web sitesinin tasarımını, işlevlerini ve kullandığınız kodları açıklayabilecek şekilde hazırlıklı olmanız beklenmektedir. Tüm öğrencilerin projelerini tamamlamış ve sunuma hazır şekilde derse gelmeleri, ayrıca belirtilen süre içerisinde UZEM üzerinden teslim etmeleri gerekmektedir."
     },
     {
-        baslik: "Görsel Tasarım Gruplaşması",
+        baslik: "Görsel Tasarım Dersi Proje Ödevi",
         tarih: "29 Aralık 2026 18:57",
         icerik: "• Gruplara göre ödev verilecektir.<br>• Bu ödevlerde her bir öğrenci 1 adet fotoğraf üretip bu fotoğraflarla birlikte basit bir web sitesi görseli tasarlayacaktır.<br>• Tasarlanan site görseli flash belleğe yüklenip 13 Ocak 2027 Çarşamba 13:30 tarihinde Ergüç hocaya teslim edilecektir. Grupta olup da teslim etmeye gelmeyen öğrencilere not girişi sağlanmayacaktır! <br><br> Gruplaşmayan kişiler rastgele belirlenecek olup değişiklik kabul edilmeyecektir.<br><br>Mevcut Gruplar <br><br> • Enes S**** <br> • Akasya D**** <br> • Ömer Faruk T****<br><br> • Mahmud Esad N*** T**** <br> • Yiğit Utku D**** <br> • Mehmet H**** <br> • Kasım Efe K**** <br><br> • Mustafa Semih F**** <br> • Mustafa D**** <br><br> • Ravza A**** <br> • Sultan Betül Ş**** <br> • Nur Sena Y**** <br><br> • Ender K**** <br> • Kerem Mert N**** <br> • Ali Yahya K**** <br> • Toprak K**** <br><br> • Elmurod K**** <br> • Hedyeh Sadeghi B**** <br><br> • Sude K**** <br> • Ceren M**** <br> • Selin Su T**** <br><br> • Emine V**** <br> • Sinem S**** <br> • Selin Lara A**** <br> • Esra A**** <br><br> • Yunus Emre O**** <br> • Yaren Ecrin A**** <br> • Azranur T**** <br><br> • Muhammed Eren S**** <br> • Alican K**** <br> • Beytullah D**** <br><br> • Semih Ç**** <br> • Yusuf Emir Ö**** <br><br> • Semih T**** <br> • Efe K**** <br><br><br>Grup Bilgisi Bulunmayanlar <br><br> • Yasin Caner C**** <br> • Öznur Y**** <br> • Meryem U***"
     }
